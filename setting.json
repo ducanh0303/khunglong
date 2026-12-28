@@ -1,0 +1,10 @@
+{
+  "theme": "dark",
+  "high_score": 32,
+  "initial_speed": 7.0,
+  "max_speed": 15.0,
+  "speed_increment": 0.0018,
+  "gravity": 0.72,
+  "jump_strength": -13.2,
+  "sound_enabled": true
+}
